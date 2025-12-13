@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+<link rel="stylesheet" href="index.css">
 
 <head>
     <meta charset="UTF-8">
@@ -10,57 +11,116 @@
 <body>
 
     <nav>
-        <a href="images/logo.png"></a>
-        <a href="home">Home</a>
-        <a href="#">insert about page</a>
-        <a href="#">insert services page</a>
-        <button>Quote</button>
+        <a href="home" class="logo">
+            <img src="images/logo.png" alt="logo" width="60">
+        </a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <button>Quote</button>
+        </div>
     </nav>
+
 
     <section class="hero">
         <h1>Drone Videography</h1>
         <button>Get a quote Today!</button>
     </section>
 
+    <section class="star_box"></section>
+
     <section class="statistics">
-        <section>
+        <section class="statsbox">
             <h3>100+</h3>
             <h5>Flights</h5>
         </section>
 
-        <section>
+        <section class="statsbox">
             <h3>100%</h3>
             <h5>Satisfied Customers</h5>
         </section>
 
-        <section>
+        <section class="statsbox">
             <h3>10+</h3>
             <h5>Years of Experience</h5>
         </section>
     </section>
 
     <section class="about">
-        <h2>About the Pilot</h2>
-        <p> Hi, my name is Adam Atkinson, and I’m a Professional Digital Marketer with a passion for adventure. I am just as comfortable navigating rapids as piloting drones and developing websites. I love to challenge myself, whether it is Spartan races, hiking, whitewater rafting, the newest drone maneuver, or website development. In my mind, Drone Piloting and Adventure are one in the same thing. </p>
+        <img src="images/adam_surfing.png" alt="Random image" width="200" height="auto">
+        <div>
+            <h2>About the Pilot</h2>
+            <p> Hi, my name is Adam Atkinson, and I’m a Professional Digital Marketer with a passion for adventure. I am
+                just as comfortable navigating rapids as piloting drones and developing websites. I love to challenge
+                myself, whether it is Spartan races, hiking, whitewater rafting, the newest drone maneuver, or website
+                development. In my mind, Drone Piloting and Adventure are one in the same thing. </p>
+        </div>
     </section>
 
     <section class="services">
         <h2>Services</h2>
-        <h3>Real Estate</h3>
-        <h3>Events</h3>
-        <h3>Commercial</h3>
+        <div class="service-card">
+            <div class="image-container">
+                <img src="images/structure.jpg" alt="">
+            </div>
+            <h3>Real Estate</h3>
+        </div>
+        <div class="service-card">
+            <div class="image-container">
+                <img src="images/girl_swiming.jpg" alt="">
+            </div>
+            <h3>Events</h3>
+        </div>
+        <div class="service-card">
+            <div class="image-container">
+                <img src="images/town.jpg" alt="">
+            </div>
+            <h3>Commercial</h3>
+        </div>
     </section>
 
-    <section class="form">
-       <h2>To speak with your Pilot</h2>
-       <p>I’m always open to new adventures and helping people with their media needs! To get in contact with me, fill out the form on the right, and I will reach out to you promptly.</p>
+
+    <section class="form-section">
+        <div class="form-content">
+            <h2>To speak with your Pilot</h2>
+            <p>I’m always open to new adventures and helping people with their media needs! To get in contact with me,
+                fill
+                out the form on the right, and I will reach out to you promptly.</p>
+        </div>
+
+        <form action="form">
+            <label for="name">Name</label>
+            <input type="name">
+            <label for="phone #">Phone #</label>
+            <input type="phone #">
+            <label for="email">Email</label>
+            <input type="email">
+            <label for="message">Message</label>
+            <input type="message">
+            <button>Submit</button>
+        </form>
+
+
+
     </section>
 
     <section class="end hero">
         <h2>Drone Videography in Idaho</h2> <!--is this supposed to be h2? -->
-        <p>Whether you're a real estate agent, event manager, or marketing manager here at Adventure AeroMaverick Videography, we have got you covered!</p>
+        <p>Whether you're a real estate agent, event manager, or marketing manager here at Adventure AeroMaverick
+            Videography, we have got you covered!</p>
         <button>Get a quote Today!</button>
     </section>
+
+    <footer>
+        <a href="about.html">About</a>
+        <a href="home" class="logo">
+            <img src="images/logo.png" alt="logo" width="60">
+        </a>
+        <a href="contact.html">Contact</a>
+
+    </footer>
 
 </body>
 

@@ -215,3 +215,7 @@ button:hover {
     transform: translateY(-3px) scale(1.05);
     box-shadow: 5px 5px 15px rgba(0,0,0,0.3);
 }
+
+.form-section {
+    padding: 80px 0;
+}
